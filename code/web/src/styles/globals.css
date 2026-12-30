@@ -1,0 +1,49 @@
+@import "tailwindcss";
+
+@theme {
+  --color-navy: #0f2a3f;
+  --color-navy-soft: #1d415c;
+  --color-teal: #0b7a75;
+  --color-teal-dark: #085e5a;
+  --color-teal-tint: #e2f1ef;
+  --color-amber: #e8a23a;
+  --color-amber-ink: #7f5007;
+  --color-amber-tint: #fcf0da;
+  --color-offwhite: #f7f6f1;
+  --color-surface: #ffffff;
+  --color-line: #dcdad1;
+  --color-ink: #16232e;
+  --color-muted: #53626e;
+  --color-danger: #a62b1f;
+  --color-danger-tint: #fbe9e7;
+  --color-ok: #1e6b3a;
+  --color-ok-tint: #e5f2e9;
+
+  --font-sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+@layer base {
+  html {
+    background: var(--color-offwhite);
+    color: var(--color-ink);
+  }
+
+  :focus-visible {
+    outline: 3px solid var(--color-teal);
+    outline-offset: 2px;
+  }
+
+  button:not(:disabled),
+  select,
+  summary {
+    cursor: pointer;
+  }
+
+  dialog {
+    margin: auto;
+  }
+
+  dialog::backdrop {
+    background: rgb(15 42 63 / 55%);
+  }
+}
